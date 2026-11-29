@@ -357,7 +357,7 @@ http://scgctvshow.sctv.com/hdlive/sctv7/index.m3u8
 http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
 #EXTINF:-1 group-title="地方及其他",Supreme Master TV (720p)
 https://lbs-us1.suprememastertv.com/720p.m3u8
-#EXTINF:-1 group-title="地方及其他",TTV (720p)
+#EXTINF:-1 group-title="地方及其他",TTV (Taiwan) (720p)
 http://162.19.247.76:22222/live/taishi/index.m3u8
 #EXTINF:-1 group-title="地方及其他",TTV News
 https://live.wcetv.com/hls/master-ttvnews.m3u8
