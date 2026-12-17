@@ -215,8 +215,8 @@ https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
 https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
 #EXTINF:-1 group-title="地方及其他",Harbin Movie Channel
 https://stream.hrbtv.net/yspd/playlist.m3u8
-#EXTINF:-1 group-title="地方及其他",Hebei TV (2160p)
-https://event.pull.hebtv.com/live/live101.m3u8
+#EXTINF:-1 group-title="地方及其他",Hebei TV (540p)
+https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8
 #EXTINF:-1 group-title="地方及其他",Hebi News Channel (480p) [Not 24/7]
 http://pili-live-hls.hebitv.com/hebi/hebi.m3u8
 #EXTINF:-1 group-title="地方及其他",Heilongjiang TV (1080p)
