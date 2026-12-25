@@ -70,6 +70,7 @@ CHC Action (1080p),http://39.134.19.68/dbiptv.sn.chinamobile.com/PLTV/88888888/2
 CHC Home Theater (1080p),http://39.134.19.153/dbiptv.sn.chinamobile.com/PLTV/88888888/224/3221226462/index.m3u8
 CND Film Discovery Channel (576p),http://125.210.152.18:9090/live/FXZL_750.m3u8
 CND Film Middle School Channel,http://live2.rxip.sc96655.com/live/zxs_4000.m3u8?A=&E=&K=&P=&S=&U=
+CTi Entertainment,http://70.39.201.210/gatt/?id=gat%3A%3Acti-yule
 CTi Variety (720p),http://23.237.10.66:16372
 Celestial Movies (576i),http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8
 Changsha News Channel,https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8?auth_key=1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2&extra_key=fOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo
@@ -91,7 +92,9 @@ Dragon TV International,https://restream.pdtvhd.com/memfs/0b1b95c9-3543-4af9-9fd
 Dunhuang TV (1080p),http://117.156.28.119/270000001111/1110000028/index.m3u8
 EBC Financial News (1080p) [Not 24/7],http://seb.sason.top/sc/dscjxw_fhd.m3u8
 EBC Foreign Movie,http://111.59.139.85:11888/tsfile/live/1217_1.m3u8?key=txiptv
+EBC Movie,http://70.39.201.210/gatt/?id=gat%3A%3Aebc-movie
 EBC News (1080p) [Not 24/7],http://seb.sason.top/sc/dsxw_fhd.m3u8
+EBC Variety,http://70.39.201.210/gatt/?id=gat%3A%3Aebc-metro
 FTV (Taiwan) (720p) [Not 24/7],http://seb.sason.top/ptv/ftv.php?id=ms
 FTV One (720p) [Not 24/7],http://seb.sason.top/ptv/ftv.php?id=dy
 Fengshang Shopping Channel (1080p),http://183.207.248.71/cntv/live1/fengshanggw/fengshanggw
@@ -107,6 +110,9 @@ Guangxi Variety & Travel Channel,http://111.59.24.227:8181/tsfile/live/1001_1.m3
 Guangzhou TV,https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
 Guizhou TV (2160p),https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
 HBO Asia Taiwan (1080p),http://125.227.210.55:1003/VideoInput/play.ts
+HOY 76,http://70.39.201.210/gatt/?id=gat%3A%3Ahoy76
+HOY 77,http://70.39.201.210/gatt/?id=gat%3A%3Ahoy77
+HOY 78,http://70.39.201.210/gatt/?id=gat%3A%3Ahoy78
 HOY Infotainment (1080p) [Geo-blocked],https://hoytv-live-stream.hoy.tv/ch78/index.m3u8
 HOY TV (1080p) [Geo-blocked],https://hoytv-live-stream.hoy.tv/ch77/index.m3u8
 Hakka TV,https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
@@ -193,7 +199,12 @@ TV BRICS Chinese (1080p),https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist
 Taiwan Indigenous TV (720p),https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
 Tianjin TV (1080p),http://39.134.115.163:8080/PLTV/88888910/224/3221225698/index.m3u8
 Tonghua TV (1080p),http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8
+Videoland Drama,http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-drama
+Videoland Max TV,http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-yule
+Videoland Movie,http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-movie
+Videoland Sports,http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport
 ViuTV (1080i),http://php.jdshipin.com/TVOD/iptv.php?id=viutv
+ViuTVsix,http://70.39.201.210/gatt/?id=gat%3A%3Aviutv6
 VoA TV China (1080p),https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
 WXTV (480p),https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
 Xi'an Business Information Channel (180p) [Not 24/7],http://stream2.xiancity.cn/xatv3/playlist.m3u8
@@ -225,3 +236,6 @@ rtmp://splay-qukan.cztv.com/live/1792059771757250?auth_key=1886667772-951bbd2034
 #EXTINF:-1 tvg-id="ZhejiangSatelliteTV.cn@SD" tvg-logo="https://i.imgur.com/NFFQNhq.png" group-title="Undefined",Zhejiang Satellite TV (1080p),http://39.134.115.163:8080/PLTV/88888910/224/3221225703/index.m3u8
 like Gecko) Chrome/144.0.0.0 Safari/537.36" group-title="Undefined",Nei Monggol TV (960p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36,https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8
+now Baogu Movies,http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y
+now Baogu Superstars,http://70.39.201.210/gatt/?id=gat%3A%3Anow-superstars-y
+now Chinese Drama Channel,http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama
