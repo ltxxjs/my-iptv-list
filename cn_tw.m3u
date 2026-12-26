@@ -134,7 +134,7 @@ http://125.210.152.18:9090/live/FXZL_750.m3u8
 #EXTINF:-1 group-title="地方及其他",CND Film Middle School Channel
 http://live2.rxip.sc96655.com/live/zxs_4000.m3u8?A=&E=&K=&P=&S=&U=
 #EXTINF:-1 group-title="地方及其他",CTi Entertainment
-http://70.39.201.210/gatt/?id=gat%3A%3Acti-yule
+http://70.39.201.210/gatt?id=gat%3A%3Acti-yule
 #EXTINF:-1 group-title="地方及其他",CTi Variety (720p)
 http://23.237.10.66:16372
 #EXTINF:-1 group-title="地方及其他",Celestial Movies (576i)
@@ -178,11 +178,11 @@ http://seb.sason.top/sc/dscjxw_fhd.m3u8
 #EXTINF:-1 group-title="地方及其他",EBC Foreign Movie
 http://111.59.139.85:11888/tsfile/live/1217_1.m3u8?key=txiptv
 #EXTINF:-1 group-title="地方及其他",EBC Movie
-http://70.39.201.210/gatt/?id=gat%3A%3Aebc-movie
+http://70.39.201.210/gatt?id=gat%3A%3Aebc-movie
 #EXTINF:-1 group-title="地方及其他",EBC News (1080p) [Not 24/7]
 http://seb.sason.top/sc/dsxw_fhd.m3u8
 #EXTINF:-1 group-title="地方及其他",EBC Variety
-http://70.39.201.210/gatt/?id=gat%3A%3Aebc-metro
+http://70.39.201.210/gatt?id=gat%3A%3Aebc-metro
 #EXTINF:-1 group-title="地方及其他",FTV (Taiwan) (720p) [Not 24/7]
 http://seb.sason.top/ptv/ftv.php?id=ms
 #EXTINF:-1 group-title="地方及其他",FTV One (720p) [Not 24/7]
@@ -214,11 +214,11 @@ https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
 #EXTINF:-1 group-title="地方及其他",HBO Asia Taiwan (1080p)
 http://125.227.210.55:1003/VideoInput/play.ts
 #EXTINF:-1 group-title="地方及其他",HOY 76
-http://70.39.201.210/gatt/?id=gat%3A%3Ahoy76
+http://70.39.201.210/gatt?id=gat%3A%3Ahoy76
 #EXTINF:-1 group-title="地方及其他",HOY 77
-http://70.39.201.210/gatt/?id=gat%3A%3Ahoy77
+http://70.39.201.210/gatt?id=gat%3A%3Ahoy77
 #EXTINF:-1 group-title="地方及其他",HOY 78
-http://70.39.201.210/gatt/?id=gat%3A%3Ahoy78
+http://70.39.201.210/gatt?id=gat%3A%3Ahoy78
 #EXTINF:-1 group-title="地方及其他",HOY Infotainment (1080p) [Geo-blocked]
 https://hoytv-live-stream.hoy.tv/ch78/index.m3u8
 #EXTINF:-1 group-title="地方及其他",HOY TV (1080p) [Geo-blocked]
@@ -226,7 +226,7 @@ https://hoytv-live-stream.hoy.tv/ch77/index.m3u8
 #EXTINF:-1 group-title="地方及其他",Hakka TV
 https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
 #EXTINF:-1 group-title="地方及其他",Harbin Comprehensive News Channel
-https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
+http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8
 #EXTINF:-1 group-title="地方及其他",Harbin Movie Channel
 http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
 #EXTINF:-1 group-title="地方及其他",Hebei TV (540p)
@@ -388,17 +388,17 @@ http://39.134.115.163:8080/PLTV/88888910/224/3221225698/index.m3u8
 #EXTINF:-1 group-title="地方及其他",Tonghua TV (1080p)
 http://lsfb.avap.jilintv.cn/zqvk7vpj/channel/43ea5771aa44421591f9dfd2b71f1b9b/index.m3u8
 #EXTINF:-1 group-title="地方及其他",Videoland Drama
-http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-drama
+http://70.39.201.210/gatt?id=gat%3A%3Avideoland-drama
 #EXTINF:-1 group-title="地方及其他",Videoland Max TV
-http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-yule
+http://70.39.201.210/gatt?id=gat%3A%3Avideoland-yule
 #EXTINF:-1 group-title="地方及其他",Videoland Movie
-http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-movie
+http://70.39.201.210/gatt?id=gat%3A%3Avideoland-movie
 #EXTINF:-1 group-title="地方及其他",Videoland Sports
-http://70.39.201.210/gatt/?id=gat%3A%3Avideoland-sport
+http://70.39.201.210/gatt?id=gat%3A%3Avideoland-sport
 #EXTINF:-1 group-title="地方及其他",ViuTV (1080i)
 http://php.jdshipin.com/TVOD/iptv.php?id=viutv
 #EXTINF:-1 group-title="地方及其他",ViuTVsix
-http://70.39.201.210/gatt/?id=gat%3A%3Aviutv6
+http://70.39.201.210/gatt?id=gat%3A%3Aviutv6
 #EXTINF:-1 group-title="地方及其他",VoA TV China (1080p)
 https://voa-ingest.akamaized.net/hls/live/2033878/tvmc08/playlist.m3u8
 #EXTINF:-1 group-title="地方及其他",WXTV (480p)
@@ -415,8 +415,6 @@ https://klmysjtzb.rcsxzx.com/hls/klmy2.m3u8
 http://110.153.180.106:55555/out_3/index.m3u8
 #EXTINF:-1 group-title="地方及其他",Xinjiang TV 3
 http://110.153.180.106:55555/out_2/index.m3u8
-#EXTINF:-1 group-title="地方及其他",Xinjiang TV 5
-http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="地方及其他",Xinjiang TV 8
 http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1
 #EXTINF:-1 group-title="地方及其他",Xizang TV Chinese
@@ -453,8 +451,8 @@ http://39.134.115.163:8080/PLTV/88888910/224/3221225703/index.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/NeigMGL/HLSv3-FTA/NeigMGL.m3u8
 #EXTINF:-1 group-title="地方及其他",now Baogu Movies
-http://70.39.201.210/gatt/?id=gat%3A%3Anow-baogu-y
+http://70.39.201.210/gatt?id=gat%3A%3Anow-baogu-y
 #EXTINF:-1 group-title="地方及其他",now Baogu Superstars
-http://70.39.201.210/gatt/?id=gat%3A%3Anow-superstars-y
+http://70.39.201.210/gatt?id=gat%3A%3Anow-superstars-y
 #EXTINF:-1 group-title="地方及其他",now Chinese Drama Channel
-http://70.39.201.210/gatt/?id=gat%3A%3Anow-chinese-drama
+http://70.39.201.210/gatt?id=gat%3A%3Anow-chinese-drama
