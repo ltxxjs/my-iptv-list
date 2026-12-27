@@ -105,7 +105,7 @@ Golden Eagle Cartoon (576p),http://223.110.245.145/ott.js.chinamobile.com/PLTV/3
 Golden Jade (1080p),http://103.172.187.30:12000/stream/mytv/null-12/master.m3u8
 Good 2 (720p),https://live.streamingfast.net/osmflivech2.m3u8
 Good TV (Taiwan) (720p) [Not 24/7],https://live.streamingfast.net/osmflivech1.m3u8
-Guangdong Satellite TV,https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8
+Guangdong Satellite TV [Not 24/7],https://h5cul1yar48um3t.wcetv.com/hls/gdsatellite.m3u8
 Guangxi Variety & Travel Channel,http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1
 Guangzhou TV,https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
 Guizhou TV (2160p),https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
@@ -115,7 +115,7 @@ HOY 77,http://70.39.201.210/gatt?id=gat%3A%3Ahoy77
 HOY 78,http://70.39.201.210/gatt?id=gat%3A%3Ahoy78
 HOY Infotainment (1080p) [Geo-blocked],https://hoytv-live-stream.hoy.tv/ch78/index.m3u8
 HOY TV (1080p) [Geo-blocked],https://hoytv-live-stream.hoy.tv/ch77/index.m3u8
-Hakka TV,https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
+Hakka TV [Not 24/7],https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
 Harbin Comprehensive News Channel,http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8
 Harbin Movie Channel,http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
 Hebei TV (540p),https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8
@@ -194,7 +194,7 @@ Sichuan TV Women and Children Channel (720p) [Not 24/7],http://scgctvshow.sctv.c
 Siping TV,http://stream2.jlntv.cn/sptv/sd/live.m3u8?_upt=f27750421743154598
 Supreme Master TV (720p),https://lbs-us1.suprememastertv.com/720p.m3u8
 TTV (Taiwan) (720p),http://162.19.247.76:22222/live/taishi/index.m3u8
-TTV News,https://live.wcetv.com/hls/master-ttvnews.m3u8
+TTV News [Not 24/7],https://hzbq8pjnoxu7ez0.wcetv.com/hls/master-ttvnews.m3u8
 TV BRICS Chinese (1080p),https://chibrics.mediacdn.ru/cdn/brics/chinese/playlist.m3u8
 Taiwan Indigenous TV (720p),https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
 Tianjin TV (1080p),http://39.134.115.163:8080/PLTV/88888910/224/3221225698/index.m3u8
