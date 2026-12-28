@@ -48,7 +48,6 @@ rtmp://59.124.75.138:1935/sat/tv111
 #EXTINF:-1 tvg-id="CTSNews.tw@SD" tvg-logo="https://i.imgur.com/V1EVtRm.png" group-title="News",CTS News [Geo-blocked],http://seb.sason.top/sc/hsxw_fhd.m3u8
 地方及其他,#genre#
 ABN China (720p),https://mediaserver.abnvideos.com/streams/abnchina.m3u8
-AXN Asia Taiwan (1080p),http://125.227.210.55:4050/VideoInput/play.ts
 Ando TV (1080p),http://play.kankanlive.com/live/1711956137852982.m3u8
 Angel TV Chinese (720p),https://janya-digimix.akamaized.net/vglive-sk-999451/chinese/ngrp:angelchinese_all/playlist.m3u8
 Anhui TV (1080p),https://restream.pdtvhd.com/memfs/c1cd2ed0-3b2b-4c25-af98-a7fb0b1eb130.m3u8
@@ -81,7 +80,6 @@ Chuxiong News Channel [Not 24/7],http://hwapi.yntv.net/ew265l/848y54.m3u8
 Chuzhou News Channel (1080p),http://live.cztv.cc:85/live/xwpd.m3u8
 Chuzhou Public Channel (400p),http://live.cztv.cc:85/live/ggpd.m3u8
 Chuzhou Science & Education Channel (400p),http://live.cztv.cc:85/live/sjpd.m3u8
-Cinemax Asia Taiwan (1080p),http://125.227.210.55:1001/VideoInput/play.ts
 DaAi 1 (720p),https://pulltv1.wanfudaluye.com/live/tv1.m3u8
 DaAi 2 (720p),https://pulltv2.wanfudaluye.com/live/tv2.m3u8
 Dali TV (720p),http://www.dalitv.com.tw:4568/live/dali/index.m3u8
@@ -109,7 +107,6 @@ Guangdong Satellite TV [Not 24/7],https://h5cul1yar48um3t.wcetv.com/hls/gdsatell
 Guangxi Variety & Travel Channel,http://111.59.24.227:8181/tsfile/live/1001_1.m3u8?authid=0&key=txiptv&playlive=1
 Guangzhou TV,https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
 Guizhou TV (2160p),https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
-HBO Asia Taiwan (1080p),http://125.227.210.55:1003/VideoInput/play.ts
 HOY 76,http://70.39.201.210/gatt?id=gat%3A%3Ahoy76
 HOY 77,http://70.39.201.210/gatt?id=gat%3A%3Ahoy77
 HOY 78,http://70.39.201.210/gatt?id=gat%3A%3Ahoy78
@@ -117,6 +114,7 @@ HOY Infotainment (1080p) [Geo-blocked],https://hoytv-live-stream.hoy.tv/ch78/ind
 HOY TV (1080p) [Geo-blocked],https://hoytv-live-stream.hoy.tv/ch77/index.m3u8
 Hakka TV [Not 24/7],https://h5cul1yar48um3t.wcetv.com/hls/hakkatv.m3u8
 Harbin Comprehensive News Channel,http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8
+Harbin Lifestyle Channel,http://livenew.bingchengxinwen.cn/shpd_sd/sd/live.m3u8
 Harbin Movie Channel,http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
 Hebei TV (540p),https://restream.pdtvhd.com/memfs/1db8c005-9365-4b32-94a4-3736987b5646.m3u8
 Hebi News Channel (480p) [Not 24/7],http://pili-live-hls.hebitv.com/hebi/hebi.m3u8
